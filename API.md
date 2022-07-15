@@ -42,7 +42,7 @@ If you would like an example repository you can clone and build off of you are f
 
 Example items can be found [here](https://github.com/AkiraDevelopment/DeezItems/tree/main/src/main/java/xyz/akiradev/deezitems/defaultitems)
 
-# Registering items 
+# Registering items and rarity's
 
 To register an item/Rarity
 ```java
