@@ -6,12 +6,12 @@ Replace $VERSION$ with the version of the plugin you are using.
 ```gradle
 repositories {
     maven { 
-        url = 'https://repo.akiradev.xyz/repository/public/' 
+        url = 'https://repo.luminescent.dev/repository/public/' 
     }
 }
 
 dependencies {
-    implementation 'xyz.akiradev:deezitems:$VERSION$'
+    implementation 'dev.luminescent:deezitems:$VERSION$'
 }
 ```
 
@@ -19,14 +19,14 @@ dependencies {
 ```xml
 <repositories>
     <repository>
-        <id>akiradev-repo</id>
-        <url>https://repo.akiradev.xyz/repository/public/</url>
+        <id>luminescent-repo</id>
+        <url>https://repo.luminescent.dev/repository/public/</url>
     </repository>
 </repositories>
 
 <dependencies>
     <dependency>
-        <groupId>xyz.akiradev</groupId>
+        <groupId>dev.luminescent</groupId>
         <artifactId>DeezItems</artifactId>
         <version>$VERSION$</version>
         <scope>provided</scope>
